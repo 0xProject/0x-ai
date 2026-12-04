@@ -24,7 +24,7 @@ Read these before writing code; they are kept current, this skill is not a copy 
 - Request and response fields: https://docs.0x.org/api-reference/solana-swap-api/swap/instructions.md
 - Swap fees: https://docs.0x.org/solana/guides/swap-fees.md
 - Errors and common questions: https://docs.0x.org/solana/need-help/faq.md
-- Runnable example: https://github.com/0xProject/0x-examples/tree/main/solana-example
+- Runnable example: https://github.com/0xProject/0x-examples/tree/main/solana
 - Anything else: `mcp__0x-mcp__searchDocs`
 
 ## Rules that are easy to get wrong
